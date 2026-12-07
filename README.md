@@ -1,2 +1,4 @@
 # armorblend_templates
-Starter scenes for armorblend
+
+Starter scenes for armorblend.
+
